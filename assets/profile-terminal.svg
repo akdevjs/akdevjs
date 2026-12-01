@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="356" viewBox="0 0 660 356" role="img" aria-labelledby="title desc">
+  <title id="title">AKDEVJS developer profile</title>
+  <desc id="desc">Abdullah Khan, frontend engineer working with React, Next.js, TypeScript, Tailwind CSS, Sass, Figma, Python and Firebase.</desc>
+  <rect x="1" y="1" width="658" height="354" rx="8" fill="#0d1117" stroke="#355b94" stroke-width="2"/>
+  <path d="M2 38H658" stroke="#303d51"/>
+  <circle cx="22" cy="20" r="5" fill="#f778ba"/><circle cx="40" cy="20" r="5" fill="#d29922"/><circle cx="58" cy="20" r="5" fill="#3fb950"/>
+  <g font-family="Consolas, 'Courier New', monospace">
+    <text x="82" y="25" fill="#9aa7b7" font-size="13">akdevjs@github:~</text>
+    <text x="622" y="25" fill="#79c0ff" text-anchor="end" font-size="13">README.md</text>
+    <text x="28" y="73" fill="#f0f6fc" font-size="22" font-weight="700">Abdullah Khan</text>
+    <text x="29" y="95" fill="#a78bfa" font-size="13">frontend engineer  /  interface craft</text>
+    <g font-size="14">
+      <text x="29" y="131" fill="#ffae57">Handle</text><path d="M115 126H402" stroke="#43546d" stroke-dasharray="2 5"/><text x="625" y="131" text-anchor="end" fill="#dbeafe">@akdevjs</text>
+      <text x="29" y="158" fill="#ffae57">Focus</text><path d="M115 153H402" stroke="#43546d" stroke-dasharray="2 5"/><text x="625" y="158" text-anchor="end" fill="#dbeafe">Web experiences</text>
+      <text x="29" y="185" fill="#ffae57">Stack</text><path d="M115 180H402" stroke="#43546d" stroke-dasharray="2 5"/><text x="625" y="185" text-anchor="end" fill="#dbeafe">React · Next.js · TypeScript</text>
+      <text x="29" y="212" fill="#ffae57">UI kit</text><path d="M115 207H402" stroke="#43546d" stroke-dasharray="2 5"/><text x="625" y="212" text-anchor="end" fill="#dbeafe">Tailwind · Sass · Figma</text>
+      <text x="29" y="239" fill="#ffae57">Also</text><path d="M115 234H402" stroke="#43546d" stroke-dasharray="2 5"/><text x="625" y="239" text-anchor="end" fill="#dbeafe">Python · Firebase</text>
+    </g>
+    <path d="M29 262H631" stroke="#303d51"/>
+    <text x="29" y="289" fill="#c9d1d9" font-size="14">CONTACT</text>
+    <text x="29" y="316" fill="#ffae57" font-size="14">LinkedIn</text><path d="M125 311H402" stroke="#43546d" stroke-dasharray="2 5"/><text x="625" y="316" text-anchor="end" fill="#79c0ff" font-size="14">linkedin.com/in/akdevjs</text>
+    <text x="29" y="339" fill="#66788f" font-size="11">~/building polished, maintainable interfaces</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">What I build</title>
+  <desc id="desc">Interfaces, design systems, web apps, and creative code, connected in one product workflow.</desc>
+  <rect x="1" y="1" width="958" height="218" rx="9" fill="#11161e" stroke="#303d51" stroke-width="2"/>
+  <g font-family="Consolas, 'Courier New', monospace">
+    <text x="26" y="31" fill="#ffae57" font-size="14">// WHAT I BUILD</text>
+    <text x="928" y="31" fill="#66788f" font-size="12" text-anchor="end">AKDEVJS / 01</text>
+  </g>
+  <path d="M56 150H904" stroke="#5d5179" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#ae9acb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="65" y="61" width="140" height="85" rx="5"/><path d="M65 82h140M82 110l25-17 28 18 28-25 25 13"/>
+    <rect x="307" y="62" width="112" height="84" rx="5"/><path d="M307 83h112M331 100h64M331 115h26M366 115h29M331 130h64"/>
+    <rect x="545" y="61" width="140" height="85" rx="5"/><path d="M545 81h140M560 97l-12 12 12 12M670 97l12 12-12 12M604 94l-13 33"/>
+    <path d="M795 107c0-13 10-23 23-23 5-20 24-33 45-28 16 4 26 16 29 31 13 0 24 10 24 23s-11 23-24 23h-74c-13 0-23-11-23-26zM855 121V85m-12 12 12-12 12 12"/>
+  </g>
+  <g fill="#8b7ba8"><circle cx="262" cy="150" r="5"/><circle cx="480" cy="150" r="5"/><circle cx="744" cy="150" r="5"/></g>
+  <g font-family="Consolas, 'Courier New', monospace" text-anchor="middle">
+    <text x="135" y="178" fill="#e6edf3" font-size="15">Interfaces</text><text x="135" y="197" fill="#7d8590" font-size="11">clear, usable screens</text>
+    <text x="363" y="178" fill="#e6edf3" font-size="15">Design systems</text><text x="363" y="197" fill="#7d8590" font-size="11">reusable patterns</text>
+    <text x="615" y="178" fill="#e6edf3" font-size="15">Web apps</text><text x="615" y="197" fill="#7d8590" font-size="11">React + Next.js</text>
+    <text x="855" y="178" fill="#e6edf3" font-size="15">Creative code</text><text x="855" y="197" fill="#7d8590" font-size="11">ideas into products</text>
+  </g>
+</svg>
